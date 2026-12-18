@@ -1,0 +1,22 @@
+# FontAwesome, Bootstrap and jQuery sources bundled with the page, not project code
+scss/** linguist-vendored
+less/** linguist-vendored
+webfonts/** linguist-vendored
+js/all*.js linguist-vendored
+js/bootstrap*.js linguist-vendored
+js/brands*.js linguist-vendored
+js/conflict-detection*.js linguist-vendored
+js/fontawesome*.js linguist-vendored
+js/jquery*.js linguist-vendored
+js/regular*.js linguist-vendored
+js/solid*.js linguist-vendored
+js/v4-shims*.js linguist-vendored
+css/all*.css linguist-vendored
+css/bootstrap*.css linguist-vendored
+css/brands*.css linguist-vendored
+css/fontawesome*.css linguist-vendored
+css/regular*.css linguist-vendored
+css/solid*.css linguist-vendored
+css/svg-with-js*.css linguist-vendored
+css/v4-*.css linguist-vendored
+css/v5-*.css linguist-vendored
